@@ -4,39 +4,39 @@
   "label": "VNM",
   "releases": [
     {
-      "tag_name": "vnm-v0.20.5",
+      "tag_name": "vnm-v0.20.6",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "VNM_0.20.5_Setup.exe",
-          "size": 72672392,
-          "sha256": "f15635fa221181e36bf58d9e79f36b876dddb5895b4f6dc04905c68397f5f7d9"
+          "name": "VNM_0.20.6_Setup.exe",
+          "size": 72677671,
+          "sha256": "73b124606dd927be43c89fe41db13bb8a303cd849fce7d5a086472299feb44f7"
         },
         {
-          "name": "VNM_0.20.5_Setup.exe.sha256",
+          "name": "VNM_0.20.6_Setup.exe.sha256",
           "size": 88,
-          "sha256": "c5869f86353643e6158cdfc737b0455dbc65c3e042a0c4780b9ab475cea8b982"
+          "sha256": "736bf8266527f4019085383b5ce8cc353b4d11625b95cb2991a3dc8d88d5fc65"
         },
         {
-          "name": "VNM_0.20.5_Windows.zip",
-          "size": 70977972,
-          "sha256": "8ef055e0593cb0dd74c2413068a535996693c6056108d19b8f19a0a8108ee2d6"
+          "name": "VNM_0.20.6_Windows.zip",
+          "size": 70983446,
+          "sha256": "518b45f9eb8785b4efa84a789087e23173baf6137943784df780ea24479f9ab1"
         },
         {
-          "name": "VNM_0.20.5_Windows.zip.sha256",
+          "name": "VNM_0.20.6_Windows.zip.sha256",
           "size": 90,
-          "sha256": "37df08cfd5573e1e4531d161897c4f2e26181f756fb24c49244bc4a2a938d6c1"
+          "sha256": "d7e72e41f7ac585bf390d26cb34ffc5c003daddee3051343d15915245a0797ee"
         },
         {
-          "name": "VNM_0.20.5_from_0.20.3_patch.zip",
-          "size": 19723938,
-          "sha256": "89cd4c9b88c51e9b11eb28175e622745ace2025b8950ece9ba25bc4b2fc74b9c"
+          "name": "VNM_0.20.6_from_0.20.5_patch.zip",
+          "size": 19734017,
+          "sha256": "0a5cf65fedda260f358f17e57db5f4b63beb629a121df7ace1116e2b29a65e80"
         },
         {
-          "name": "VNM_0.20.5_from_0.20.3_patch.zip.sha256",
+          "name": "VNM_0.20.6_from_0.20.5_patch.zip.sha256",
           "size": 100,
-          "sha256": "a292e5f640425395ca7c72e8da2f4f40d9575b636631bdb099a67505756e997f"
+          "sha256": "e1c153dd9ad4cfd1933e21bf1c2113f28ecebfc983fe8722be6297a04db62a4f"
         }
       ]
     }
