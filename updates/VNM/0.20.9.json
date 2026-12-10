@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "application": "tailoc-vnm-local",
+  "label": "VNM",
+  "releases": [
+    {
+      "tag_name": "vnm-v0.20.9",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "VNM_0.20.9_Setup.exe",
+          "size": 72690302,
+          "sha256": "3e6ee44360dc4ccce5e09d5e61f9184fad1570dd9acbc49aa6a3b176f886a06a"
+        },
+        {
+          "name": "VNM_0.20.9_Setup.exe.sha256",
+          "size": 88,
+          "sha256": "df2bd15679e4bb51f678db7f54aa1e1d75c6c7e1a50ad6558092e4b4a62d497b"
+        },
+        {
+          "name": "VNM_0.20.9_Windows.zip",
+          "size": 70995158,
+          "sha256": "d1c40c60d8313c21e5c2ab72f8cc40fb027906502f9f0ebc77255616e6bd12dc"
+        },
+        {
+          "name": "VNM_0.20.9_Windows.zip.sha256",
+          "size": 90,
+          "sha256": "eeb23b5433e31de37ee1317910a0dccad1ee5cd4a4b604b6855dbcdd5c5aa9e2"
+        },
+        {
+          "name": "VNM_0.20.9_from_0.20.7_patch.zip",
+          "size": 19742680,
+          "sha256": "a42cc045a09c5ea0891ff41dd81f96716b3bd7e1935f8bda6711642ed4d0209e"
+        },
+        {
+          "name": "VNM_0.20.9_from_0.20.7_patch.zip.sha256",
+          "size": 100,
+          "sha256": "48d97976d89a1d3bfdb7b5be8891530fdffa222ae84c3c2d1002313e8e43acc9"
+        }
+      ]
+    }
+  ]
+}
