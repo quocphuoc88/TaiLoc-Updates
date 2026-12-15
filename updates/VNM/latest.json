@@ -4,39 +4,39 @@
   "label": "VNM",
   "releases": [
     {
-      "tag_name": "vnm-v0.20.9",
+      "tag_name": "vnm-v0.20.10",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "VNM_0.20.9_Setup.exe",
-          "size": 72690302,
-          "sha256": "3e6ee44360dc4ccce5e09d5e61f9184fad1570dd9acbc49aa6a3b176f886a06a"
+          "name": "VNM_0.20.10_Setup.exe",
+          "size": 72693034,
+          "sha256": "faaf7b02fac98fda9eb32f758aed153832383f32c81145f8bbe186891539c005"
         },
         {
-          "name": "VNM_0.20.9_Setup.exe.sha256",
-          "size": 88,
-          "sha256": "df2bd15679e4bb51f678db7f54aa1e1d75c6c7e1a50ad6558092e4b4a62d497b"
+          "name": "VNM_0.20.10_Setup.exe.sha256",
+          "size": 89,
+          "sha256": "292052f2f3889b2237d2d149032681a317831fb56405e32dfaa9488eb4c421b7"
         },
         {
-          "name": "VNM_0.20.9_Windows.zip",
-          "size": 70995158,
-          "sha256": "d1c40c60d8313c21e5c2ab72f8cc40fb027906502f9f0ebc77255616e6bd12dc"
+          "name": "VNM_0.20.10_Windows.zip",
+          "size": 70998807,
+          "sha256": "5b4e9f11985cc015992c47a6a16ce373a3a640005e7395c6d845c5eb3075b6ea"
         },
         {
-          "name": "VNM_0.20.9_Windows.zip.sha256",
-          "size": 90,
-          "sha256": "eeb23b5433e31de37ee1317910a0dccad1ee5cd4a4b604b6855dbcdd5c5aa9e2"
+          "name": "VNM_0.20.10_Windows.zip.sha256",
+          "size": 91,
+          "sha256": "ba8c176744fa1d103ac87271557105b49fe37700bece84ff741ddf6a13f2c1e2"
         },
         {
-          "name": "VNM_0.20.9_from_0.20.7_patch.zip",
-          "size": 19742680,
-          "sha256": "a42cc045a09c5ea0891ff41dd81f96716b3bd7e1935f8bda6711642ed4d0209e"
+          "name": "VNM_0.20.10_from_0.20.9_patch.zip",
+          "size": 19774809,
+          "sha256": "88374b5e0ff257af9a3d5d3777cc244d18da3e67b83e307bbeb7d3f2a508f8a4"
         },
         {
-          "name": "VNM_0.20.9_from_0.20.7_patch.zip.sha256",
-          "size": 100,
-          "sha256": "48d97976d89a1d3bfdb7b5be8891530fdffa222ae84c3c2d1002313e8e43acc9"
+          "name": "VNM_0.20.10_from_0.20.9_patch.zip.sha256",
+          "size": 101,
+          "sha256": "56bf0c49a207087b85839a99dd2e1c7498436d651fa284ea1e8f9f77f7353aff"
         }
       ]
     }
